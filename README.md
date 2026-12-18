@@ -9,7 +9,7 @@ src="https://capsule-render.vercel.app/api?type=waving&color=0:AEC2F0,100:F5F7FA
 
 <p align="center">
 <img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1100&color=5E6C96&center=true&vCenter=true&width=600&lines=AI+%26+Fullstack+Developer;Studying+at+Gachon+University"
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1100&color=5E6C96&center=true&vCenter=true&width=600&lines=AI+%26+Fullstack+Developer;A+Mouse+That+Codes+%F0%9F%90%AD"
 />
 </p>
 
